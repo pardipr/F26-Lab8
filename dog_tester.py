@@ -1,7 +1,7 @@
 #TO-DO: write purpose of this file
 # Author: Pardip Rooprai
 # Date: 11/27/2026
-# Purpose: Lab8a
+# Purpose: Lab8a Tester
 
 # import the Dog class from dog file
 from dog import Dog

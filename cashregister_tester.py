@@ -1,7 +1,7 @@
 # cashregister_tester
 # Author: Pardip Rooprai
 # Date: 11/27/2026
-# lab8c
+# lab8c Tester
 
 from cashregister import CashRegister
 def main():

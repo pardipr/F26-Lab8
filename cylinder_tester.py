@@ -1,7 +1,7 @@
 # cylinder_tester
 # Author: Pardip Rooprai
 # Date: 11/27/2026
-# Purpose: Lab8b
+# Purpose: Lab8b Tester
 
 from cylinder import Cylinder
 
