@@ -1,9 +1,9 @@
 # Add comments before you do anything else.
 #--------------------------------
 #!/usr/bin/env python3
-# Author:
-# Date:
-# Purpose: class Dog
+# Author: Pardip Rooprai
+# Date: 11/27/2026
+# Purpose: class Dog (Lab8a)
 #--------------------------------
 
 class Dog:
@@ -23,3 +23,4 @@ class Dog:
     def bark(self):
         # each class method can access instance variables.
         return f"{self.dog_name} says woof!"
+

@@ -1,9 +1,9 @@
 # Add comments before you do anything else.
 
 #!/usr/bin/env python3
-# Author:
-# Date:
-# Purpose: models the cash register in super markets.
+# Author: Pardip Rooprai
+# Date: 11/27/2026
+# Purpose: models the cash register in super markets. (lab8c)
 
 # TO DO 1: Complete the functions below according to given instructions. 
 
